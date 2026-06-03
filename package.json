@@ -1,0 +1,20 @@
+{
+  "name": "road-passenger-safety-admin",
+  "version": "0.1.0",
+  "description": "道路客运企业安全管理系统（开源演示版）— 车辆台账、驾驶员台账、证照到期预警",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  },
+  "license": "MIT"
+}
